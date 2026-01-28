@@ -1,0 +1,21 @@
+# Secrets / keys
+.local_ai_keys/
+*.key
+
+# Encrypted data & databases
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
